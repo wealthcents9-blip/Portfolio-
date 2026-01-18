@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pranay's Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+  background:linear-gradient(135deg,#eaf4ff,#ffffff);
+  color:#0a2540;
+  overflow-x:hidden;
+}
+section{padding:80px 8%}
+h2{font-size:36px;margin-bottom:20px}
+p{opacity:.85;line-height:1.7}
+.btn{
+  display:inline-block;
+  padding:14px 28px;
+  border-radius:30px;
+  font-weight:600;
+  text-decoration:none;
+  transition:.3s;
+  cursor:pointer;
+}
+.primary{
+  background:#0077ff;
+  color:#fff;
+  box-shadow:0 0 20px rgba(0,119,255,.35);
+}
+.primary:hover{transform:translateY(-3px)}
+.whatsapp{
+  background:#25D366;
+  color:#fff;
+  margin-top:15px;
+  animation:shake 2.5s infinite;
+}
+@keyframes shake{
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(2px)}
+  75%{transform:translateX(-2px)}
+}
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:40px;
+}
+.hero-text{max-width:520px}
+.hero-text h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+.hero-text span{color:#0077ff}
+.hero-img{
+  width:280px;height:280px;
+  border-radius:50%;
+  overflow:hidden;
+  border:6px solid rgba(0,119,255,.3);
+  box-shadow:0 0 40px rgba(0,119,255,.4);
+}
+.hero-img img{
+  width:100%;height:100%;
+  object-fit:cover;
+}
+.glass{
+  background:rgba(255,255,255,.55);
+  backdrop-filter:blur(14px);
+  border-radius:18px;
+  padding:30px;
+  box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+.project{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+.project a{margin-top:10px}
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+.reveal.show{
+  opacity:1;
+  transform:none;
+}
+.left{transform:translateX(-60px)}
+.right{transform:translateX(60px)}
+.left.show,.right.show{transform:none}
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:.7;
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hi, I'm <span>Pranay</span></h1>
+    <p>I design premium websites that convert visitors into real customers. Clean UI, smooth animations, business-focused.</p><br>
+
+    <a class="btn primary" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})">View My Work</a><br>
+    <a href="https://wa.me/917623881369" target="_blank" class="btn whatsapp">Chat on WhatsApp</a>
+  </div>
+
+  <div class="hero-img">
+    <img src="profile.jpg" alt="Pranay">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="reveal">
+  <h2>About Me</h2>
+  <div class="glass">
+    <p>I build modern landing pages and business websites for restaurants, solar companies, interiors, and local brands.  
+    My focus is <strong>speed, clarity, and premium feel</strong>.</p>
+  </div>
+</section>
+
+<!-- WHY CHOOSE ME -->
+<section>
+  <h2 class="reveal">Why Choose Me</h2>
+  <div class="grid">
+    <div class="glass reveal left">⚡ Fast Delivery & Lightweight Code</div>
+    <div class="glass reveal right">🎯 Conversion Focused Layouts</div>
+    <div class="glass reveal left">✨ Premium Animations & UI</div>
+    <div class="glass reveal right">📱 Mobile Perfect Designs</div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <h2 class="reveal">My Work</h2>
+
+  <div class="glass project reveal left">
+    <div>
+      <h3>Solar Company Website</h3>
+      <p>Price calculator, lead form, modern landing experience.</p>
+      <a class="btn primary" href="https://codepen.io/Wealthcents/full/vEKyQWw" target="_blank">Visit This Website</a>
+    </div>
+  </div><br>
+
+  <div class="glass project reveal right">
+    <div>
+      <h3>Restaurant / Hotel Booking Demo</h3>
+      <p>Table booking concept, premium dining UI.</p>
+      <a class="btn primary" href="https://codepen.io/Wealthcents/full/EaygMgR" target="_blank">Visit This Website</a>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+  <h2 class="reveal">What You Get</h2>
+  <div class="grid">
+    <div class="glass reveal left">✔ SEO Ready Structure</div>
+    <div class="glass reveal right">✔ WhatsApp Lead Integration</div>
+    <div class="glass reveal left">✔ Custom Branding</div>
+    <div class="glass reveal right">✔ Scalable for Future</div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="reveal">
+  <div class="glass">
+    <h2>Let’s Build Something Powerful</h2>
+    <p>If you want a website that actually brings customers, let’s talk.</p><br>
+    <a href="https://wa.me/917623881369" target="_blank" class="btn whatsapp">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Pranay — Premium Web Designer
+</footer>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+  reveals.forEach(r=>{
+    const top=r.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){
+      r.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
